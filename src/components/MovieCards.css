@@ -1,0 +1,30 @@
+/* Updated to modern design with lighter colors */
+.movie-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+  border: 1px solid #e0e0e0; /* Light gray border */
+  margin: 10px;
+  background-color: #ffffff; /* White background */
+  color: #333333; /* Dark gray text */
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.actions button {
+  transition: background-color 0.3s ease;
+}
+
+.actions button.liked {
+  background-color: #ff6f61; /* Modern coral color for liked state */
+}
+
+.movie-card .actions {
+  margin-top: auto;
+  padding: 10px;
+  border-top: 1px solid #e0e0e0; /* Light gray separator */
+}
